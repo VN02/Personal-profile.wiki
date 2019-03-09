@@ -1,6 +1,0 @@
-[电子邮箱](www.baidu.com)  
-[【476944298@qq.com】](www.baidu.com)  
-[微信](www.baidu.com)  
-[【wsg13807349189】](www.baidu.com)  
-[联系电话](www.baidu.com)  
-[【13807349189】](www.baidu.com)  
