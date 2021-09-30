@@ -18,7 +18,7 @@ Trasportation Engineerning - September 2015-July 2019
 * Major:Traffic Engineering
 * Concentration:Urban road design and planning
 * Relevant courses:Road engineering,Traffic planning and design,Computer Basics,C# programming
-***
+
 #### Shanghai maritime Univercity
 ```
 Trasportation Engineerning - September 2020-July 2022
