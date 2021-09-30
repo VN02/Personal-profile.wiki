@@ -14,14 +14,13 @@ Address|1550 Haigang Avenue, Pudong New Area, Shanghai, China
 * Road design & Traffic design.
 
 ## Experience
-_Bytedance Nuverse - January 2021-March 2021_ 
+#### Bytedance Nuverse
+_unity software engineer intern - January 2021-March 2021_ 
 
 * Physical optimization.
-* Add a new collider in this plugin.
+* Add a new collider to [physical cloth plugin](https://assetstore.unity.com/packages/tools/physics/magica-cloth-160144) .
 * Batching some Jobs so that processing time decreased by 2ms per frame.
-* optimizing [physical cloth plugin](https://assetstore.unity.com/packages/tools/physics/magica-cloth-160144) by AABB algorithm and processing speed increased by 21%.
-
-
+* optimizing this plugin by AABB algorithm and processing speed increased by 21%.
 
 ## Education
 #### Hunan City University 
@@ -30,7 +29,8 @@ _Trasportation Engineerning - September 2015-July 2019_
 
 * Major in Traffic Engineering.
 * Urban road design and planning.
-* Relevant courses:Traffic planning and design,Computer Basics,Cpp baisc programming,Civil Engineering and Coad engineering.
+* Relevant courses:  
+Traffic planning and design, Computer Basics, Cpp baisc programming, Civil Engineering and Coad engineering.
 *** 
 #### Shanghai maritime Univercity
 
@@ -38,7 +38,8 @@ _Trasportation Engineerning - September 2020-July 2022_
 
 * Major in Transportation Engineering.
 * Navigation 3D simulation.
-* Relevant courses:Traffic engineering,Basics of database structure,Basics of Graphics 3D.
+* Relevant courses:  
+Traffic engineering,Basics of database structure,Basics of Graphics 3D.
 
 ## Projects
 #### Deverloper of [Automatic Dynamic Bone](https://github.com/OneYoungMean/Automatic-DynamicBone)
