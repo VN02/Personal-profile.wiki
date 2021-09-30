@@ -1,5 +1,3 @@
-_Last Update：2021.9.30_
-
 # Yulong Wang
 Head|Message 
 -:|:- 
@@ -8,8 +6,6 @@ Age|24
 Mail| 3303609008@qq.com    
 Phone| +86 15292078231  
 Address|1550 Haigang Avenue, Pudong New Area, Shanghai, China
-
-
 ## Education
 #### Hunan City University 
 ```
