@@ -31,7 +31,7 @@ _Trasportation Engineerning - September 2015-July 2019_
 * Urban road design and planning.
 * Relevant courses:  
 Traffic planning and design, Computer Basics, Cpp baisc programming, Civil Engineering and Coad engineering.
-*** 
+
 #### Shanghai maritime Univercity
 
 _Trasportation Engineerning - September 2020-July 2022_
